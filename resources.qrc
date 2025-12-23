@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/icons">
+        <file>img/add_diamond.svg</file>
+        <file>img/delete.svg</file>
+        <file>img/error.svg</file>
+        <file>img/exit.svg</file>
+        <file>img/experiment.svg</file>
+        <file>img/icon.png</file>
+        <file>img/error_red.svg</file>
+    </qresource>
+</RCC>

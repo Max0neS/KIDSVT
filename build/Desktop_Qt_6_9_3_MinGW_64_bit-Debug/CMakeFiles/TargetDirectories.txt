@@ -1,0 +1,5 @@
+C:/Users/Phoug/Documents/QtProjects/Other/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/CMakeFiles/MemoryTest.dir
+C:/Users/Phoug/Documents/QtProjects/Other/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+C:/Users/Phoug/Documents/QtProjects/Other/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+C:/Users/Phoug/Documents/QtProjects/Other/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/CMakeFiles/MemoryTest_autogen_timestamp_deps.dir
+C:/Users/Phoug/Documents/QtProjects/Other/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/CMakeFiles/MemoryTest_autogen.dir
